@@ -1,3 +1,4 @@
+
 # Exercise 05 - joinStrings
 
 ## Step 1: Learn
